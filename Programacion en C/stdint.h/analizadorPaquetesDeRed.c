@@ -20,8 +20,8 @@ struct StCabeceraEmpaquetada {
 // es la mas grande
 union StConvertidorIP {
 
-  uint32_t direccion_cruda; // 4 byte
-  uint8_t octetos[4];       // 1 bytes
+  uint32_t direccion_cruda; // 4 bytes
+  uint8_t octetos[4];       // 1 byte
 };
 
 int main(void) {

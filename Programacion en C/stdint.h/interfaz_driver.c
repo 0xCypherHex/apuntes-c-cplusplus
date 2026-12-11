@@ -12,7 +12,7 @@ struct file_operations {
   int (*abrir_dispositivo)(void);
 
   // Puntero a función que recibe un buffer crudo y su tamaño
-  int (*leer_dispositivo)(void *vBuffer, long unsigned iLongitud);
+  int (*leer_dispositivo)(void *buffer, long unsigned iLongitud);
 
   // Puntero a función que recibe un buffer crudo para escribir
   int (*escribir_dispositivo)(void *buffer, long unsigned iLongitud);

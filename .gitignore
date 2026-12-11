@@ -1,0 +1,19 @@
+# Ignorar todo por defecto
+*
+
+# Permitir recorrer subcarpetas y conservar archivos con extension (.c, .cpp, .h, .hpp, .md)
+!*/
+!*.*
+!Makefile
+!LICENSE
+!README
+
+# Ignorar binarios y objetos compilados con extension (Windows y Linux)
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.o
+*.out
+*.so
+*.a
